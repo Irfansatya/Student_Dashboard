@@ -1,0 +1,21 @@
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.exe.config
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.exe
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.pdb
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.AssemblyReference.cache
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.Form1.resources
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.Properties.Resources.resources
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.GenerateResource.cache
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.CoreCompileInputs.cache
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.exe
+I:\_TUGAS SEKOLAH KELAS 11 - Semester 2\PBT\Visual Studio\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.pdb
+D:\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.exe.config
+D:\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.exe
+D:\ProjectUH_DataAbsen\bin\Debug\ProjectUH_DataAbsen.pdb
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.AssemblyReference.cache
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.SuggestedBindingRedirects.cache
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.Form1.resources
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.Properties.Resources.resources
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.GenerateResource.cache
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.csproj.CoreCompileInputs.cache
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.exe
+D:\ProjectUH_DataAbsen\obj\Debug\ProjectUH_DataAbsen.pdb
